@@ -1,0 +1,9 @@
+Provider started
+PeerID: 12D3KooWExhsMg98X7g2zrABVFeBVbaDV84TYezGgx7GbSC1u82C
+Addresses:
+  /ip4/127.0.0.1/tcp/4003/p2p/12D3KooWExhsMg98X7g2zrABVFeBVbaDV84TYezGgx7GbSC1u82C
+  /ip4/192.168.0.194/tcp/4003/p2p/12D3KooWExhsMg98X7g2zrABVFeBVbaDV84TYezGgx7GbSC1u82C
+Bootstrap peers: [/ip4/127.0.0.1/tcp/4001/p2p/12D3KooWRkDq2yxUY2xydKtfos6pMuQ7LKrj44wrpqQqQgyfXgcV]
+Public Key: JrQP22pH+k24OhHHayRP/nj4NkS01JtGqOBcEwk7xkY=
+2025/08/15 00:16:08 Health check and metrics endpoints started on :8090
+Shutting down...
